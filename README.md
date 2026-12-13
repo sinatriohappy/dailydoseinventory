@@ -6,6 +6,7 @@ Desktop **Inventory Management & Point-of-Sale (POS)** application built with **
 ![JavaFX 21](https://img.shields.io/badge/JavaFX-21.0.3-18181B?style=flat-square&logo=openjdk&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-JDBC-18181B?style=flat-square&logo=sqlite&logoColor=white)
 ![Maven](https://img.shields.io/badge/Build-Maven-18181B?style=flat-square&logo=apachemaven&logoColor=white)
+![License: MIT](https://img.shields.io/badge/License-MIT-18181B?style=flat-square)
 
 ---
 
@@ -86,7 +87,8 @@ dailydoseinventory/
 ```bash
 git clone https://github.com/sinatriohappy/dailydoseinventory.git
 cd dailydoseinventory
-mvn javafx:run
+mvn test         # Run JUnit 5 unit tests
+mvn javafx:run   # Launch the desktop application
 ```
 
 ### Run via IntelliJ IDEA
